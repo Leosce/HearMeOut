@@ -83,5 +83,5 @@ This project depends on, but does not redistribute, AV-HuBERT and fairseq (Meta 
 ## Acknowledgments
 
 - Shi, Bowen, et al. ["Learning Audio-Visual Speech Representation by Masked Multimodal Cluster Prediction."](https://arxiv.org/abs/2201.02184) ICLR 2022. (AV-HuBERT)
-- [fairseq](https://github.com/facebookresearch/fairseq) — Facebook AI Research Sequence-to-Sequence Toolkit
-- [Helsinki-NLP/opus-mt-en-ar](https://huggingface.co/Helsinki-NLP/opus-mt-en-ar) — English–Arabic translation
+- [fairseq](https://github.com/facebookresearch/fairseq) — Facebook AI Research Sequence-to-Sequence Toolkit.
+- [Helsinki-NLP/opus-mt-en-ar](https://huggingface.co/Helsinki-NLP/opus-mt-en-ar) — English–Arabic translation.
